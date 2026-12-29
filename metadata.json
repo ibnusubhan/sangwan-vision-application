@@ -1,0 +1,6 @@
+{
+  "name": "Sangwan Vision Application",
+  "description": "Manufacturing vision camera quality inspection app for master sample teaching, real-time OK/NG visual matching with voice feedback, and exportable inspection history.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
